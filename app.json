@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Water Reynolds",
+    "slug": "water-reynolds-calculator",
+    "scheme": "waterreynolds",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.waterreynolds"
+    },
+    "android": {
+      "package": "com.example.waterreynolds",
+      "adaptiveIcon": {
+        "backgroundColor": "#E9F7FB"
+      }
+    }
+  }
+}
